@@ -48,6 +48,12 @@ Die folienbasierten Kurzimpulse werden durch Gruppenarbeiten, gemeinsame Übunge
 
 ---
 
+## Inhaltsverzeichnisse
+
+Die folgende Übersicht enthält Modul 2 und seine Einheiten mit direkten LiaScript-Links und Zeitangaben.
+
+- [Inhaltsverzeichnis](Inhaltsverzeichnis.md)
+
 ## Hinweis zur Nachnutzung
 
 Die Materialien können frei genutzt, adaptiert und in eigene Lehr-/Lernkontexte integriert werden. Beiträge und Weiterentwicklungen sind ausdrücklich willkommen! Bitte öffne ein Issue oder sende einen Pull Request.

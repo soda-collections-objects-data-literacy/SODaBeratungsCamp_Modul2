@@ -1,3 +1,19 @@
+<!--
+author: Canan Hastik und Gudrun Schwenk
+email: soda@sammlungen.io
+
+title: SODa BeratungsCamp - Modul 2, Einheit 1
+version: v1.0.0
+language: DE
+
+icon: https://raw.githubusercontent.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/refs/heads/main/assets/SODa-Logo_full.svg
+
+link: https://raw.githubusercontent.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/refs/heads/main/soda.css
+
+comment: Dieses Modul führt in die Analyse und Strukturierung von Konservierungs- und Restaurierungsdaten am Beispiel medienarchäologischer Erschließung ein und wurde als Präsenz-Workshop erprobt. Die Workshopmaterialien wurden als OER veröffentlicht.
+
+-->
+
 # SODaBeratungsCamp: Modul 2
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24584230.svg)](https://doi.org/10.5281/zenodo.24584230)

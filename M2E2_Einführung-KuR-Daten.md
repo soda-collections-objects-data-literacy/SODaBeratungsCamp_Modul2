@@ -129,8 +129,8 @@ Die strukturierte Erschließung beginnt mit der Analyse vorhandener relevanter I
 
 Für die folgende Analyse werden zwei Beispiele aus dem Bereich medienarchäologischer Erschließung betrachtet:
 
-- CurcuitLab Rave Racer [4]
-- MEGA e.V. T42 [5]
+- CurcuitLab Rave Racer [4] [5]
+- MEGA e.V. T42 [6]
 
 Beide Beispiele verdeutlichen, wie unterschiedlich eine medienarchäologische Arbeit und die entsprechende Dokumentation zur Wiederherstellung eines Objektes sein kann.
 
@@ -138,7 +138,7 @@ Beide Beispiele verdeutlichen, wie unterschiedlich eine medienarchäologische Ar
 
 ### Beispiel: Rave Racer
 
-Das Rave Racer Projekt dokumentiert die historische Aufarbeitung eines zweisitzigen Arcade-Fahrsimulators des japanischen Herstellers Namco aus dem Jahr 1995. Das Gerät wurde dem Circuit Lab 2025 vom Computerspielemuseum als Leihgabe zur Verfügung gestellt und wird im Zusammenhang mit einer technischen Restaurierung an der Burg Giebichenstein Kunsthochschule Halle untersucht und bearbeitet. [4] [5]
+Das [Rave Racer Projekt](https://racerprojekt.de/) dokumentiert die historische Aufarbeitung eines zweisitzigen Arcade-Fahrsimulators des japanischen Herstellers Namco aus dem Jahr 1995. Das Gerät wurde dem Circuit Lab 2025 vom Computerspielemuseum als Leihgabe zur Verfügung gestellt und wird im Zusammenhang mit einer technischen Restaurierung an der Burg Giebichenstein Kunsthochschule Halle untersucht und bearbeitet. [4] [5]
 
 Das Beispiel enthält damit Informationen zu unterschiedlichen Bereichen:
 
@@ -154,7 +154,7 @@ Das Beispiel enthält damit Informationen zu unterschiedlichen Bereichen:
 
 ### Beispiel: T42 / Tennis for Two
 
-Beim Projekt T42 / Tennis for Two ging es darum eine Rekonstruktion (re-creation) aus fragmentarischer Quellenlage herzuleiten. Es lag keine umfassende technische Dokumentation vor noch war das Original vorhanden. Aus wenigen heterogenen Informationen mussten technische Funktion, Spiellogik und konkrete Umsetzung erschlossen werden. [6]
+Beim [Projekt T42 / Tennis for Two](https://www.m-e-g-a.org/exhibition/t42-tennis-for-two-with-new-media-gamescom-2012/) ging es darum eine Rekonstruktion (re-creation) aus fragmentarischer Quellenlage herzuleiten. Es lag keine umfassende technische Dokumentation vor noch war das Original vorhanden. Aus wenigen heterogenen Informationen mussten technische Funktion, Spiellogik und konkrete Umsetzung erschlossen werden. [6]
 
 Zur Verfügung standen unter anderem:
 

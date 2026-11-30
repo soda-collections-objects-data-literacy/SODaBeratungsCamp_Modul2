@@ -29,6 +29,8 @@ Die didaktische Umsetzung verbindet folienbasierte Kurzimpulse mit Gruppenarbeit
 
 Das Modul ist als OER konzipiert. Veröffentlicht werden die Workshopmaterialien, die eine eigenständige Durchführung und Anpassung in Beratungs- und Schulungssituationen ermöglichen. Ein besonderer Fokus liegt auf der praktischen Anwendbarkeit der vermittelten Inhalte. Daher wurde strukturiert die Lernzielmatrix zum FDM nachgenutzt. [2]
 
+Für die Übung in Einheit 3 können Sie im [SODa Semantic Coworking-Space](https://manager.scs.sammlungen.io/) eine WissKI-Instanz anlegen. [6]
+
 Die Zielgruppen orientieren sich an den SODa Personas (z. B. Sammlungsleitende, Forschende, Restaurator*innen, technisches Personal). [3] Das Modul wurde als Präsenz-Workshop pilotiert und unter einer CC-BY-4.0-Lizenz veröffentlicht.
 
 ---
@@ -177,6 +179,8 @@ Lernende können...
 [4] Fischer, K., & Witt, N. (2026). Bericht zum Metadatenschema für die Dokumentation von Konservierungs- und Restaurierungsmaßnahmen (Version v.1). Zenodo. https://doi.org/10.5281/zenodo.22871824
 
 [5] Hastik, C., & Schwenk, G. A. (2025, Dezember 5). SODaBeratungsCamp: Modul 1. Zenodo. https://doi.org/10.5281/zenodo.17832837
+
+[6] SODa. (o. D.). Semantic Coworking Space. https://sammlungen.io/kb/scs (Stand: 26.11.2026)
 
 ---
 

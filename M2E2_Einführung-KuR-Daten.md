@@ -209,37 +209,6 @@ Für eine strukturierte Konservierungs- und Restaurierungsdokumentation reicht e
 >
 > Dauer: ca. 20 Min.
 
-VORSCHLAG
-
-## 2.3 Übung: Dokumentation lesen und annotieren 
-
-Übung: Gruppenarbeit
-
-> **Gruppe 1 und 2: CircuitLab – Rave Racer**
->
-> **Gruppe 3 und 4: MEGA e. V. – T42 / Tennis for Two**
-> 
-> In den beiden vorgestellten Beispielen liegen Informationen zur medienarchäologischen Erschließung in Form von Projektdokumentationen vor.
-> 
-> In der folgenden Übung wird untersucht, welche konservierungs- und restaurierungsrelevanten Informationen in diesen Dokumentationen enthalten sind und wie sie mithilfe des KuR-MDS strukturiert erschlossen werden können.
->
-> **Projektdokumentation Rave Racer:**
-> Die technische Dokumentation des Überholungsprozesses ist abrufbar im [Burg Aarcade Wiki](https://www.burg-halle.de/burg-arcade/doku.php?id=start) des Studiengangs Multimedia|VR-Design der Burg Giebichenstein Kunsthochschule Halle unter [Namco Rave Racer](https://www.burg-halle.de/burg-arcade/doku.php?id=rave_racer).
->
-> **Projektdokumentation MEGA e. V.**
->
-> **Projektdokumentation T42 / Tennis for Two:**
->
-> **KuR-MDS**:
->
->
-> **Leifragen:**
->
-> - Welche Aussagen stammen unmittelbar aus einer Quelle – und welche Aussagen entstehen erst durch fachliche Interpretation und Rekonstruktion?
->
-> - Welche Informationen sind vorhanden und wie können wir sie mithilfe des KuR-MDS strukturieren?
->
-> Dauer: ca. 20 Min.
 ---
 
 ## 2.4 Vergleich und gemeinsame Auswertung

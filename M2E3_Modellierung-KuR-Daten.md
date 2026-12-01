@@ -184,6 +184,19 @@ Weitere Diskussionsfragen:
 
 ---
 
+## 3.5 Fazit des Moduls
+
+Die Analyse, Strukturierung und Modellierung von Konservierungs- und Restaurierungsdaten sind miteinander verbundene Schritte eines fachlichen Erschließungsprozesses:
+
+- Metadatenschemata unterstützen die systematische Strukturierung fachlicher Informationen.
+- Kontrollierte Terminologien unterstützen deren konsistente Beschreibung.
+- Die Analyse bestehender Dokumentationen erfordert fachliche Interpretation und die Berücksichtigung unterschiedlicher Informations- und Erkenntniskontexte.
+- Ereignisorientierte Datenmodelle ermöglichen es, Zusammenhänge zwischen Objekten, Personen, Maßnahmen und weiteren Ereignissen explizit abzubilden.
+
+Die **Qualität strukturierter Forschungsdaten** hängt somit nicht allein von den verwendeten Werkzeugen und Standards ab, sondern wesentlich von den fachlichen Entscheidungen im Prozess der Erschließung und Modellierung.
+
+---
+
 ## Quellenangaben
 
 [1] NFDI4Objects. (o. D.). Metadatenschema für die Dokumentation von Konservierungs- und Restaurierungsmaßnahmen (Conservation Metadata Schema oder kurz KuR-MDS), Version 1.0. Conservation Data Framework Online Portal. https://nfdi4objects.github.io/n4o_conservation_data_framework/conservation-metadataschema/ (Stand: 26.11.2026)

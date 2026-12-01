@@ -158,12 +158,17 @@ Im dargestellten Beispiel wird (rechts) die **Erhaltungsmaßnahme vom Typ Rekons
 
 > Für die Durchführung dieser Übung und die anschließende Diskussion in 3.4 wurde eine SCS-WissKI-Instanz vorbereitet und Daten aus der Dokumentation zu den Projekten Rave Racer [10] und T42 / Tennis for Two [11] vorerfasst, die von den Workshopteilnehmenden zu ergänzen waren. Sie können sich zu diesem Zweck und zur Vorbereitung einer eigenen SCS-WissKI-Instanz auf dem SODa Semantic Co-Working Space anmelden: https://manager.scs.sammlungen.io/
 
-
 [SCS-WissKI Medienarchäologie](https://wisski-medienarchaeologie.wisski.scs.sammlungen.io)
 
-- Datensatz **Rave Racer** kennenlernen
-- fehlende Angaben gemeinsam ergänzen
-- Daten zu **T42 / Tennis for Two** erfassen
+**Arbeitsauftrag:**
+
+- Lernen Sie den bereits vorerfassten Datensatz zum Projekt **Rave Racer** kennen.
+- Greifen Sie auf die Annotationsergebnisse aus Einheit 2 zurück und ergänzen Sie gemeinsam fehlende Angaben.
+- Erfassen Sie ausgewählte Informationen zum Projekt **T42 / Tennis for Two**.
+- Wählen Sie eine in Einheit 2 identifizierte Erhaltungsmaßnahme aus. Erfassen Sie diese im SCS-WissKI und verknüpfen Sie sie mit dem betreffenden Objekt sowie – soweit dokumentiert – mit beteiligten Personen und weiteren relevanten Ereignissen.
+- Achten Sie darauf, welche Informationen sich nicht unmittelbar aus der Dokumentation in das ereignisorientierte Datenmodell übertragen lassen.
+
+Die dabei gewonnenen Erkenntnisse und offenen Fragen bilden die Grundlage für die anschließende gemeinsame Diskussion.
   
 ---
 

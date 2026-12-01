@@ -62,7 +62,7 @@ Sie können beispielsweise als
 
 - Fließtexte,
 - Abbildungen,
-- technischen Beschreibungen,
+- technische Beschreibungen,
 - Projektwebseiten oder
 - unterschiedlichen analogen und digitalen Informationsquellen
 
@@ -82,7 +82,7 @@ Das **Beispiel MEGA65** verdeutlicht, wie stark relevante Informationen über un
 
 ---
 
-### Beipiel: MEGA65 [3]
+### Beispiel: MEGA65 [3]
 
 ![MEGA65](assets/mega65.JPG)
 
@@ -102,7 +102,7 @@ Das **Beispiel MEGA65** verdeutlicht, wie stark relevante Informationen über un
 >
 > - Forum: [Official MEGA65 support forum @ Forum64](https://mega65.net) das deutschsprachige Community Forum
 >
-> - GitHub Repo's: [MEGA65 Open-Source](https://github.com/MEGA65) und [XEMU](https://github.lgb.hu/xemu) für VHDL des MEGA65 cores, Tools, Emulator, usw.
+> - GitHub-Repositories: [MEGA65 Open-Source](https://github.com/MEGA65) und [XEMU](https://github.lgb.hu/xemu) für VHDL des MEGA65 cores, Tools, Emulator, usw.
 >
 > - Aternative Computer / Arcade / Konsolen-Cores kostenlos auf https://cores.mega65.org
 
@@ -111,7 +111,6 @@ Das **Beispiel MEGA65** verdeutlicht, wie stark relevante Informationen über un
 Stand: 26.11.2026
 
 ---
-
 
 ### Eine Dokumentation ist nicht automatisch ein strukturierter Datensatz
 
@@ -123,13 +122,16 @@ Die strukturierte Erschließung beginnt mit der Analyse vorhandener relevanter I
 - mehrfach vorkommen,
 - nur indirekt aus dem Kontext hervorgehen oder vollständig fehlen.
 
+Die Überführung einer bestehenden Dokumentation in strukturierte KuR-Daten ist daher keine rein formale Übertragung von Informationen in vorgegebene Datenfelder. 
+Sie erfordert fachliche Entscheidungen darüber, welche Informationen relevant sind, wie sie voneinander abgegrenzt werden und in welchen Zusammenhängen sie stehen.
+
 ---
 
 ## 2.2 Weitere medienarchäologische Beispiele
 
 Für die folgende Analyse werden zwei Beispiele aus dem Bereich medienarchäologischer Erschließung betrachtet:
 
-- CurcuitLab Rave Racer [4] [5]
+- Curcuit Lab Rave Racer [4] [5]
 - MEGA e.V. T42 [6]
 
 Beide Beispiele verdeutlichen, wie unterschiedlich eine medienarchäologische Arbeit und die entsprechende Dokumentation zur Wiederherstellung eines Objektes sein kann.
@@ -181,31 +183,49 @@ Damit unterscheiden sich nicht nur die vorhandenen Informationen, sondern auch d
 
 Eine Information kann beispielsweise am vorhandenen Objekt beobachtet, einer historischen Quelle entnommen, während einer Untersuchung erzeugt oder im Zuge einer Rekonstruktion aus anderen Informationen hergeleitet worden sein.
 
+Dabei ist zwischen dem Inhalt einer Information, ihrer Quelle und der Art ihrer Erschließung zu unterscheiden. Auch Unsicherheiten und nicht dokumentierte Informationen müssen als solche erkennbar bleiben.
+
 Für eine strukturierte Konservierungs- und Restaurierungsdokumentation reicht es daher nicht aus, lediglich festzuhalten, welche Information vorliegt. Ebenso relevant ist, woher sie stammt, in welchem Zusammenhang sie entstanden ist und wie sie erschlossen wurde.
 
 > **Strukturierung bedeutet deshalb in diesem Kontext nicht nur, vorhandene Informationen zu ordnen, sondern auch ihre Zusammenhänge und Entstehungskontexte nachvollziehbar zu machen.**
 
 ---
 
-## 2.3 Übung: Dokumentation lesen und annotieren 
+## 2.3 Übung: Dokumentation lesen und annotieren
 
-Übung: Gruppenarbeit
-
-> **Gruppe 1 und 2: CircuitLab – Rave Racer**
+> **Übung: Gruppenarbeit**
+>
+> **Gruppe 1 und 2: Circuit Lab – Rave Racer**
 >
 > **Gruppe 3 und 4: MEGA e. V. – T42 / Tennis for Two**
-> 
+>
 > In den beiden vorgestellten Beispielen liegen Informationen zur medienarchäologischen Erschließung in Form von Projektdokumentationen vor.
-> 
+>
 > In der folgenden Übung wird untersucht, welche konservierungs- und restaurierungsrelevanten Informationen in diesen Dokumentationen enthalten sind und wie sie mithilfe des KuR-MDS strukturiert erschlossen werden können.
 >
-> Jede Gruppe erhält die jeweilige Projektdokumentation als Präsentation (.ppt/.pptx) sowie das KuR-MDS [1] als Referenz.
+> Jede Gruppe erhält eine kuratierte Zusammenstellung von Screenshots der jeweiligen Projektdokumentation als Begleitmaterial (PDF) sowie das KuR-MDS [1] als Referenz.
 >
-> **Leifragen:**
+> **Arbeitsauftrag:**
+>
+> - Identifiziert ausgewählte konservierungs- und restaurierungsrelevante Informationen in der Dokumentation.
+>
+> - Ordnet diese Informationen geeigneten Metadatenelementen des KuR-MDS [1] zu.
+>
+> - Haltet die jeweilige Quellenstelle sowie fehlende, mehrdeutige oder nur implizit dokumentierte Informationen fest.
+>
+> - Identifiziert mindestens eine dokumentierte Maßnahme oder einen für die Erschließung relevanten Vorgang, der in Einheit 3 weiterbearbeitet werden kann.
+>
+> **Leitfragen:**
 >
 > - Welche Aussagen stammen unmittelbar aus einer Quelle – und welche Aussagen entstehen erst durch fachliche Interpretation und Rekonstruktion?
 >
 > - Welche Informationen sind vorhanden und wie können wir sie mithilfe des KuR-MDS strukturieren?
+>
+> - Welche Informationen fehlen oder lassen sich nicht eindeutig zuordnen?
+>
+> - Welche Zusammenhänge zwischen den Informationen lassen sich erkennen?
+>
+> Haltet eure Annotationsergebnisse für die anschließende gemeinsame Auswertung und die Weiterbearbeitung in Einheit 3 fest.
 >
 > Dauer: ca. 20 Min.
 
@@ -242,6 +262,8 @@ Zunächst vergleichen jeweils die beiden Gruppen, die dasselbe Beispiel bearbeit
 > - Welche Informationen ließen sich mit dem KuR-MDS eindeutig strukturieren und wo entstanden Schwierigkeiten?
 >
 > - Welche für eine strukturierte Dokumentation relevanten Informationen fehlten?
+>
+> - Welche Beziehungen zwischen Objekten, Personen, Maßnahmen und weiteren Vorgängen wurden in den Dokumentationen sichtbar?
 > 
 > Dauer: ca. 5 Min.
 
@@ -249,8 +271,13 @@ Zunächst vergleichen jeweils die beiden Gruppen, die dasselbe Beispiel bearbeit
 
 **Fazit:**
 
-> Strukturierung bedeutet nicht nur, Informationen Kategorien zuzuordnen. Sie erfordert auch, Kontext der Informationen, ihre Herkunft und die Beziehungen zwischen den Informationen nachvollziehbar zu machen.
-
+> Strukturierung bedeutet nicht nur, Informationen Kategorien zuzuordnen. Sie erfordert auch, den Kontext der Informationen, ihre Herkunft und die Beziehungen zwischen den Informationen nachvollziehbar zu machen.
+>
+> Die Zuordnung zu Metadatenelementen stellt dabei einen ersten Schritt der strukturierten Erschließung dar.
+>
+> In Einheit 3 wird darauf aufbauend untersucht, wie die identifizierten Informationen und ihre Beziehungen in einem ereignisorientierten Datenmodell erfasst und miteinander verknüpft werden können.
+>
+> Die Annotationsergebnisse aus Einheit 2 bilden hierfür die Arbeitsgrundlage.
  
 ---
 

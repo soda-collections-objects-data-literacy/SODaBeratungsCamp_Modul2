@@ -246,7 +246,7 @@ unittitle: Ereignisorientierte Datendokumentation im SCS-WissKI
 
 unitnumber: 3  
 
-duration unit: 40 Minuten (PT45M)
+duration unit: 40 Minuten (PT40M)
 
 rights: CC-BY 4.0
 

@@ -2,7 +2,7 @@
 author: Canan Hastik und Gudrun Schwenk
 email: soda@sammlungen.io
 
-title: SODa BeratungsCamp - Modul 2, Einheit 0
+title: SODa BeratungsCamp - Modul 2, Inhaltsverzeichnis
 version: v1.0.0
 language: DE
 

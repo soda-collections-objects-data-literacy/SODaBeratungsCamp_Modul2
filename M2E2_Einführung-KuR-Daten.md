@@ -441,3 +441,27 @@ title: Computer Core Overview
 url: https://kugelblitz360.github.io/m65-altcores/
 
 format: text/html
+
+type: Webseite (Historische Projektdokumentation)
+
+title: Das Rave Racer Projekt
+
+url: https://racerprojekt.de
+
+format: text/html
+
+type: Wiki (Technische Projektdokumentation)
+
+title: Rave Racer (Namco, 1995) – BURG ARCADE
+
+url: https://burg-halle.de/burg-arcade/doku.php?id=rave_racer
+
+format: text/html
+
+type: Webseite (Online-Projektdokumentation)
+
+title: T42 – Tennis for Two
+
+url: https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two
+
+format: text/html

@@ -320,7 +320,7 @@ unittitle: Analyse und Strukturierung unstrukturierter Konservierungs- und Resta
 
 unitnumber: 2  
 
-duration unit: 30 Minuten (PT30M)
+duration unit: 35 Minuten (PT35M)
 
 rights: CC-BY 4.0
 

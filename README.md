@@ -89,10 +89,14 @@ runtime environment: https://liascript.github.io
 
 [![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
 
-Dieses Repository steht unter der [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)-Lizenz.  
+Sofern nicht anders angegeben, steht dieses Repository unter der [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)-Lizenz.  
 Bitte nenne bei Verwendung die Quelle wie folgt:
 
 > SODa-Initiative. *SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices*. https://github.com/[user]/[repo], CC BY 4.0
+
+### Ausnahmen
+
+Für folgende Übungsmaterialien gelten abweichende Lizenzen. 
 
 ---
 

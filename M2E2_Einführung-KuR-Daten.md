@@ -103,7 +103,7 @@ Das **Beispiel MEGA65** verdeutlicht, wie stark relevante Informationen über un
 >
 > - Forum: [Official MEGA65 support forum @ Forum64](https://mega65.net) das deutschsprachige Community Forum
 >
-> - GitHub-Repositories: [MEGA65 Open-Source](https://github.com/MEGA65) und [XEMU](https://github.lgb.hu/xemu) für VHDL des MEGA65 cores, Tools, Emulator, usw.
+> - GitHub-Repositories: [MEGA65 Open-Source](https://github.com/MEGA65) und [XEMU](https://github.lgb.hu/xemu) für VHDL des MEGA65-Cores, Tools, Emulator usw.
 >
 > - Aternative Computer / Arcade / Konsolen-Cores kostenlos auf https://cores.mega65.org
 
@@ -241,7 +241,7 @@ Zunächst vergleichen jeweils die beiden Gruppen, die dasselbe Beispiel bearbeit
 >
 > Gemeinsame Auswertung:
 >
-> - Welche Informationen habt ihr identifiziert und welchen Elementen des KuR-MDS [1] habt ihr ihnen zugeordnet?
+> - Welche Informationen habt ihr identifiziert und welchen Elementen des KuR-MDS [1] habt ihr sie zugeordnet?
 > 
 > - Wo unterscheiden sich die Annotationen der beiden Gruppen?
 > 

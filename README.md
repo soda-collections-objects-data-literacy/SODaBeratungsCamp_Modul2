@@ -98,7 +98,7 @@ Bitte nenne bei Verwendung die Quelle wie folgt:
 
 ### Lizenzausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2
 
-Das Begleitmaterial (Pfad) enthält Screenshots und Ausschnitte fremder Websites. Diese Inhalte sind **nicht** von der CC-BY-Lizenz dieses Repositories erfasst, sondern unterliegen den Rechten und Lizenzen der jeweiligen Urheber\*innen:
+Das [Begleitmaterial](https://github.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/tree/main/Begleitmaterialien) enthält Screenshots und Ausschnitte fremder Websites. Diese Inhalte sind **nicht** von der CC-BY-Lizenz dieses Repositories erfasst, sondern unterliegen den Rechten und Lizenzen der jeweiligen Urheber\*innen:
 
 **Rekonstruktionsdokumentation I (Rave Racer)**
 

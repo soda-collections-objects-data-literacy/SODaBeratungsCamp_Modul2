@@ -105,7 +105,7 @@ Das **Beispiel MEGA65** verdeutlicht, wie stark relevante Informationen über un
 >
 > - GitHub-Repositories: [MEGA65 Open-Source](https://github.com/MEGA65) und [XEMU](https://github.lgb.hu/xemu) für VHDL des MEGA65-Cores, Tools, Emulator usw.
 >
-> - Aternative Computer / Arcade / Konsolen-Cores kostenlos auf https://cores.mega65.org
+> - Alternative Computer / Arcade / Konsolen-Cores kostenlos auf https://cores.mega65.org
 
 ---
 
@@ -132,8 +132,8 @@ Sie erfordert fachliche Entscheidungen darüber, welche Informationen relevant s
 
 Für die folgende Analyse werden zwei Beispiele aus dem Bereich medienarchäologischer Erschließung betrachtet:
 
-- Curcuit Lab Rave Racer [4] [5]
-- MEGA e.V. T42 [6]
+- Circuit Lab – Rave Racer [4] [5] [7]
+- MEGA e. V. – T42 / Tennis for Two [6] [9]
 
 Beide Beispiele verdeutlichen, wie unterschiedlich eine medienarchäologische Arbeit und die entsprechende Dokumentation zur Wiederherstellung eines Objektes sein kann.
 
@@ -141,7 +141,16 @@ Beide Beispiele verdeutlichen, wie unterschiedlich eine medienarchäologische Ar
 
 ### Beispiel: Rave Racer
 
-Das [Rave Racer Projekt](https://racerprojekt.de/) dokumentiert die historische Aufarbeitung eines zweisitzigen Arcade-Fahrsimulators des japanischen Herstellers Namco aus dem Jahr 1995. Das Gerät wurde dem Circuit Lab 2025 vom Computerspielemuseum als Leihgabe zur Verfügung gestellt und wird im Zusammenhang mit einer technischen Restaurierung an der Burg Giebichenstein Kunsthochschule Halle untersucht und bearbeitet. [4] [5]
+Das [Rave Racer Projekt](https://racerprojekt.de/) dokumentiert die historische Aufarbeitung eines zweisitzigen Arcade-Fahrsimulators des japanischen Herstellers Namco aus dem Jahr 1995. Das Gerät wurde dem Circuit Lab 2025 vom Computerspielemuseum als Leihgabe zur Verfügung gestellt und wird im Zusammenhang mit einer technischen Restaurierung an der Burg Giebichenstein Kunsthochschule Halle untersucht und bearbeitet. [4] [5] [7]
+
+**Projektdokumentationen:**
+
+- [Historische Projektdokumentation – Das Rave Racer Projekt](https://racerprojekt.de/) [4]
+- [Technische Restaurierungsdokumentation – BURG ARCADE](https://burg-halle.de/burg-arcade/doku.php?id=rave_racer) [7]
+
+**Begleitmaterial:**
+
+- [Rave Racer – Historische und technische Projektdokumentation (PDF)](Begleitmaterialien/M2E2_Begleitmaterial_Rave-Racer.pdf) [8]
 
 Das Beispiel enthält damit Informationen zu unterschiedlichen Bereichen:
 
@@ -157,7 +166,16 @@ Das Beispiel enthält damit Informationen zu unterschiedlichen Bereichen:
 
 ### Beispiel: T42 / Tennis for Two
 
-Beim [Projekt T42 / Tennis for Two](https://www.m-e-g-a.org/exhibition/t42-tennis-for-two-with-new-media-gamescom-2012/) ging es darum eine Rekonstruktion (re-creation) aus fragmentarischer Quellenlage herzuleiten. Es lag keine umfassende technische Dokumentation vor noch war das Original vorhanden. Aus wenigen heterogenen Informationen mussten technische Funktion, Spiellogik und konkrete Umsetzung erschlossen werden. [6]
+Beim [Projekt T42 / Tennis for Two](https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two) ging es darum, eine Rekonstruktion (re-creation) aus fragmentarischer Quellenlage herzuleiten. Es lag weder eine umfassende technische Dokumentation vor noch war das Original vorhanden. Aus wenigen heterogenen Informationen mussten technische Funktion, Spiellogik und konkrete Umsetzung erschlossen werden. [6] [9]
+
+**Projektdokumentationen:**
+
+- [T42 – Tennis for Two – Projektdokumentation](https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two) [9]
+- [T42 – Tennis for Two – Ausstellung auf der gamescom 2012](https://www.m-e-g-a.org/exhibition/t42-tennis-for-two-with-new-media-gamescom-2012/) [6]
+
+**Begleitmaterial:**
+
+- [T42 – Tennis for Two – Projektdokumentation (PDF)](Begleitmaterialien/M2E2_Begleitmaterial_T42.pdf) [10]
 
 Zur Verfügung standen unter anderem:
 
@@ -176,9 +194,8 @@ Für eine nachvollziehbare Dokumentation muss deshalb erkennbar bleiben, was üb
 
 Die beiden Beispiele zeigen unterschiedliche Ausgangssituationen medienarchäologischer Erschließung:
 
-- Bei **Rave Racer** ist ein materielles Objekt vorhanden, das untersucht und bearbeitet werden kann. Im Verlauf der Arbeit entstehen und verändern sich Bauteile, Informationen zum Objekt, seinem Zustand, seiner technischen Funktionsweise und zu den durchgeführten Maßnahmen.
-
-- Bei **T42 / Tennis for Two** ist das ursprüngliche Objekt beziehungsweise der historische Aufbau nicht mehr vorhanden. Die Rekonstruktion basiert deshalb auf fragmentarisch überlieferten Quellen und Interviews, aus denen technische und funktionale Zusammenhänge erschlossen und fehlende Informationen teilweise hergeleitet werden müssen.
+- Bei **Rave Racer** ist ein materielles Objekt vorhanden, das untersucht und bearbeitet werden kann. Im Verlauf der Arbeit können sich Bauteile und der Zustand des Objekts verändern. Gleichzeitig entstehen neue Informationen zum Objekt, seiner technischen Funktionsweise und zu den durchgeführten Maßnahmen.
+ - Bei **T42 / Tennis for Two** ist das ursprüngliche Objekt beziehungsweise der historische Aufbau nicht mehr vorhanden. Die Rekonstruktion basiert deshalb auf fragmentarisch überlieferten Quellen und Interviews, aus denen technische und funktionale Zusammenhänge erschlossen und fehlende Informationen teilweise hergeleitet werden müssen.
 
 Damit unterscheiden sich nicht nur die vorhandenen Informationen, sondern auch deren Entstehungs- und Erkenntniskontexte.
 
@@ -204,8 +221,16 @@ Für eine strukturierte Konservierungs- und Restaurierungsdokumentation reicht e
 >
 > In der folgenden Übung wird untersucht, welche konservierungs- und restaurierungsrelevanten Informationen in diesen Dokumentationen enthalten sind und wie sie mithilfe des KuR-MDS strukturiert erschlossen werden können.
 >
-> Jede Gruppe erhält eine kuratierte Zusammenstellung von Screenshots der jeweiligen Projektdokumentation als Begleitmaterial (PDF) sowie das KuR-MDS [1] als Referenz.
+> Jede Gruppe erhält eine kuratierte Zusammenstellung von Website-Screenshots der jeweiligen Projektdokumentationen als Begleitmaterial (PDF) sowie das KuR-MDS [1] als Referenz.
 >
+> **Begleitmaterialien:**
+>
+> - Gruppe 1 und 2: [Rave Racer – Historische und technische Projektdokumentation (PDF)](Begleitmaterialien/M2E2_Begleitmaterial_Rave-Racer.pdf) [8]
+> - Gruppe 3 und 4: [T42 – Tennis for Two – Projektdokumentation (PDF)](Begleitmaterialien/M2E2_Begleitmaterial_T42.pdf) [10]
+>
+> Die Quellen-, Rechte- und Lizenzangaben sind den Deckblättern der Begleitmaterialien zu entnehmen.
+>
+> **Arbeitsauftrag:**>
 > **Arbeitsauftrag:**
 >
 > - Identifiziert ausgewählte konservierungs- und restaurierungsrelevante Informationen in der Dokumentation.
@@ -296,6 +321,14 @@ Zunächst vergleichen jeweils die beiden Gruppen, die dasselbe Beispiel bearbeit
 
 [6] MEGA Museum of Electronic Games & Art e. V. (o. D.). T42: Tennis For Two with New Media @ gamescom 2012 [Ausstellungsseite]. https://www.m-e-g-a.org/exhibition/t42-tennis-for-two-with-new-media-gamescom-2012/ (Stand: 26.11.2026)
 
+[7] Burg Giebichenstein Kunsthochschule Halle. (2026). Rave Racer (Namco, 1995) [Technische Restaurierungsdokumentation]. BURG ARCADE. https://burg-halle.de/burg-arcade/doku.php?id=rave_racer (Stand: 30.11.2026)
+
+[8] SODa. (2026). Das Rave Racer Projekt – Historische und technische Projektdokumentation [Kuratierte Zusammenstellung von Website-Screenshots]. Begleitmaterial zum SODa BeratungsCamp, Modul 2, Einheit 2. [PDF](Begleitmaterialien/M2E2_Begleitmaterial_Rave-Racer.pdf)
+
+[9] MEGA Museum of Electronic Games & Art e. V. (o. D.). T42 – Tennis for Two [Projektdokumentation]. https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two (Stand: 30.11.2026)
+
+[10] SODa. (2026). T42 – Tennis for Two – Historische und technische Projektdokumentation [Kuratierte Zusammenstellung von Website-Screenshots]. Begleitmaterial zum SODa BeratungsCamp, Modul 2, Einheit 2. [PDF](Begleitmaterialien/M2E2_Begleitmaterial_T42.pdf)
+
 ---
 
 ### Metadaten
@@ -324,7 +357,7 @@ duration unit: 35 Minuten (PT35M)
 
 rights: CC-BY 4.0
 
-rights description: Dieses Material steht unter der Lizenz Creative Commons Attribution 4.0 International.
+rights description: Dieses Material steht, sofern nicht anders angegeben, unter der Lizenz Creative Commons Attribution 4.0 International. Inhalte Dritter und die in den Begleitmaterialien wiedergegebenen Originalinhalte sind von dieser Lizenz ausgenommen und unterliegen den jeweils ausgewiesenen Rechte- und Lizenzbestimmungen.
 
 rights link: https://creativecommons.org/licenses/by/4.0/
 
@@ -465,3 +498,19 @@ title: T42 – Tennis for Two
 url: https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two
 
 format: text/html
+
+type: PDF-Dokument (Didaktisches Begleitmaterial)
+
+title: Rave Racer – Historische und technische Projektdokumentation
+
+url: https://github.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/blob/main/Begleitmaterialien/M2E2_Begleitmaterial_Rave-Racer.pdf
+
+format: application/pdf
+
+type: PDF-Dokument (Didaktisches Begleitmaterial)
+
+title: T42 – Tennis for Two – Historische und technische Projektdokumentation
+
+url: https://github.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/blob/main/Begleitmaterialien/M2E2_Begleitmaterial_T42.pdf
+
+format: application/pdf

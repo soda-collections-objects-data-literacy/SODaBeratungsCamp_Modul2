@@ -58,14 +58,13 @@ Die folgende Übersicht enthält Modul 2 und seine Einheiten mit direkten LiaScr
 
 ## Hinweis zur Nachnutzung
 
-Die Materialien können frei genutzt, adaptiert und in eigene Lehr-/Lernkontexte integriert werden. Beiträge und Weiterentwicklungen sind ausdrücklich willkommen! Bitte öffne ein Issue oder sende einen Pull Request.
+Die Lehr- und Lernmaterialien können im Rahmen der CC BY 4.0-Lizenz frei genutzt, adaptiert und in eigene Lehr- und Lernkontexte integriert werden.
 
-Die in diesem Ordner enthaltenen Daten stehen unter der Lizenz **CC BY 4.0**  
-(Creative Commons Attribution 4.0 International).
+Bei der Nachnutzung sind die Urheber:innen und die Quelle zu nennen, die Lizenz anzugeben und vorgenommene Änderungen kenntlich zu machen.
 
-Das bedeutet: Sie dürfen die Daten frei nutzen, teilen und weiterverarbeiten, solange die Quelle genannt wird.
+Beiträge und Weiterentwicklungen sind ausdrücklich willkommen! Bitte öffne ein Issue oder sende einen Pull Request.
 
-**Ausnahme:** Das Begleitmaterial zum SODa BeratungsCamp - Modul 2 (Rekonstruktionsdokumentation I und II) enthält Fremdinhalte (Texte, Bilder, Dokumentation von Patrick Vonderau, Burg Arcade und MEGA e.V.), die von dieser Lizenz ausgenommen sind. Dafür gelten die Lizenzen und Rechte der jeweiligen Urheber\*innen, siehe Lizenzhinweis im Abschnitt "Lizenz".
+**Ausnahme:** Gesondert gekennzeichnete Inhalte Dritter, insbesondere die in den Begleitmaterialien zu Rave Racer und T42 – Tennis for Two wiedergegebenen Originalinhalte, sind von der CC BY 4.0-Lizenz ausgenommen. Für diese gelten die jeweiligen Rechte- und Lizenzbestimmungen (siehe Abschnitt „Lizenz“).
 
 ---
 
@@ -91,31 +90,37 @@ runtime environment: https://liascript.github.io
 
 [![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
 
-Sofern nicht anders angegeben, steht dieses Repository unter der [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)-Lizenz.  
-Bitte nenne bei Verwendung die Quelle wie folgt:
+Die im Rahmen des SODa BeratungsCamps erstellten Lehr- und Lernmaterialien stehen, sofern nicht anders angegeben, unter der [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)-Lizenz.
 
-> SODa-Initiative. *SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices*. https://github.com/[user]/[repo], CC BY 4.0
+Der vollständige Lizenztext befindet sich in der Datei [LICENSE](LICENSE). Ergänzende Rechte- und Lizenzhinweise sind der Datei [LICENSE-NOTICE.md](LICENSE-NOTICE.md) zu entnehmen.
 
-### Lizenzausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2
+Bitte beachte bei der Nachnutzung die [Zitationsempfehlung](#zitationsempfehlung).
 
-Das [Begleitmaterial](https://github.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/tree/main/Begleitmaterialien) enthält Screenshots und Ausschnitte fremder Websites. Diese Inhalte sind **nicht** von der CC-BY-Lizenz dieses Repositories erfasst, sondern unterliegen den Rechten und Lizenzen der jeweiligen Urheber\*innen:
+### Lizenzausnahmen: Inhalte Dritter und Begleitmaterialien
 
-**Rekonstruktionsdokumentation I (Rave Racer)**
+Die [Begleitmaterialien](Begleitmaterialien/) zum SODa BeratungsCamp – Modul 2 enthalten kuratierte Zusammenstellungen von Website-Screenshots und Ausschnitten externer Projektdokumentationen.
 
-| Inhalt | Urheber\*innen / Quelle | Lizenz |
-|--------|---------------------|--------|
+Die darin wiedergegebenen Originalinhalte sind von der CC BY 4.0-Lizenz der SODa-Lehr- und Lernmaterialien ausgenommen. Für sie gelten die jeweiligen Rechte- und Lizenzbestimmungen.
+
+**Rave Racer – Historische und technische Projektdokumentation**
+
+| Inhalt | Urheber:innen / Quelle | Rechte und Lizenz |
+|---|---|---|
 | Historische Dokumentation: Texte | Patrick Vonderau, 2026, [racerprojekt.de](https://racerprojekt.de) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de) |
-| Technische Restaurierungsdokumentation | Burg Arcade, Burg Giebichenstein Kunsthochschule Halle, [Dokumentation](https://burg-halle.de/burg-arcade/doku.php?id=rave_racer) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders gekennzeichnet |
-| Bildmaterial | Jonas Hansen, Wiebke Krause sowie weitere gemäß Originalwebsite | keine offene Lizenz erteilt, alle Rechte bei den Urheber\*innen (individuelle Nachweise siehe Originalwebsite) |
+| Technische Restaurierungsdokumentation | BURG ARCADE, Burg Giebichenstein Kunsthochschule Halle, [Projektdokumentation](https://burg-halle.de/burg-arcade/doku.php?id=rave_racer) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders angegeben |
+| Bildmaterial | Jonas Hansen, Wiebke Krause sowie weitere Urheber:innen gemäß Originalquellen | Individuelle Rechte- und Lizenzbestimmungen gemäß Originalquellen |
 
-**Rekonstruktionsdokumentation II (T42 - Tennis for Two)**
+**T42 – Tennis for Two – Historische und technische Projektdokumentation**
 
-| Inhalt | Urheber\*in / Quelle | Lizenz |
-|--------|---------------------|--------|
-| Texte und Bildmaterial | Museum of Electronic Games & Art (MEGA e.V.), 2026, [m-e-g-a.org](https://m-e-g-a.org) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de) |
+| Inhalt | Urheber:innen / Quelle | Rechte und Lizenz |
+|---|---|---|
+| Texte und Bildmaterial | MEGA – Museum of Electronic Games & Art e. V., [Projektdokumentation](https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two) | Bereitstellung als Begleitmaterial mit freundlicher Genehmigung von MEGA e. V.; weitergehende Nachnutzung gemäß den jeweiligen Rechte- und Lizenzbestimmungen |
 
+Abrufdatum der Projektdokumentationen: 30.11.2026.
 
-Alle Quellen wurden zuletzt am 30.11.2026 zuletzt abgerufen. Die Weiterverwendung richtet sich ausschließlich nach den oben genannten Bedingungen bzw. nach den Vorgaben der Originalquellen. Die Lizenzen der einzelnen Quellen dürfen nicht miteinander vermischt werden: Wer Inhalte aus verschiedenen Quellen in einem neuen Werk kombiniert, muss prüfen, ob sich Lizenzbedingungen (z.B. BY-NC und BY-SA) vereinbaren lassen.
+Die Zusammenstellung der Materialien führt nicht zu einer Änderung der ursprünglichen Lizenzbedingungen. Für die weitergehende Nachnutzung einzelner Inhalte sind die jeweiligen Rechte- und Lizenzbestimmungen zu beachten.
+
+Weitere Quellen-, Rechte- und Lizenzangaben befinden sich auf den Deckblättern der Begleitmaterialien. Auch gesondert gekennzeichnete Abbildungen und Logos innerhalb der Lehr- und Lernmaterialien sind von der CC BY 4.0-Lizenz ausgenommen.
 
 ---
 

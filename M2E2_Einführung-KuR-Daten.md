@@ -53,6 +53,8 @@ Bei der konservierungs- und restaurierungsbezogenen Arbeit entstehen kontinuierl
 
 Gleichzeitig können diese Informationen in sehr unterschiedlichen Dokumentationsformaten vorliegen.
 
+---
+
 ### Leitfrage 
 
 > Wie gelangen wir von einer bereits vorhandenen unstrukturierten Dokumentation konservierungs- und restaurierungsbezogener Daten zu strukturierten KuR-Daten?

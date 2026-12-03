@@ -99,6 +99,7 @@ Lernende können...
 
 1\.12 Thesauri zur Beschreibung von Konservierungs- und Restaurierungsmaßnahmen benennen. (LZ-ID SODa\_03\_006\_0752a)
 
+---
 
 ### Lernziele in Einheit 2
 
@@ -113,6 +114,8 @@ Lernende können...
 2\.4  eigenständig unstrukturierte Datendokumentationen auf fehlende, mehrdeutige oder nur implizit dokumentierte Informationen analysieren. (LZ-ID SODa\_03\_001\_0630)
 
 2\.5  Herausforderungen bei der Überführung unstrukturierter Dokumentationen in strukturierte Dokumentationen erläutern. (LZ-ID SODa\_03\_001\_0631)
+
+---
 
 ### Lernziele in Einheit 3
 

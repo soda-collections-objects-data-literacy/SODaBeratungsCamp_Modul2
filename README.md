@@ -30,7 +30,7 @@ Gudrun Schwenk, https://orcid.org/0009-0002-3156-8339
 
 ## Inhalte
 
-Dieses Modul enthält Materialien für einen Präsenzworkshop im Format eines Beratungscamps. Im Mittelpunkt stehen **Metadaten und Metadatenschemata** in der Konservierungs- und Restaurierungsdokumentation sowie die **ereignisorientierte Erfassung von Konservierungs- und Restaurierungsmaßnahmen**.
+Dieses Modul enthält Materialien für einen Präsenzworkshop im Format eines BeratungsCamps. Im Mittelpunkt stehen **Metadaten und Metadatenschemata** in der Konservierungs- und Restaurierungsdokumentation sowie die **ereignisorientierte Erfassung von Konservierungs- und Restaurierungsmaßnahmen**.
 
 **Einheit 1** stellt in Kurzimpulsen das **Metadatenschema für die Dokumentation von Konservierungs- und Restaurierungsmaßnahmen (KuR-MDS)** vor, das die NFDI4Objects-TWG (Temporary Working Group) „Community-Standards für kontrollierte Vokabulare und Austauschformate im Bereich der Erhaltung und Pflege des kulturellen Erbes“ entwickelt hat. **Einheit 2** widmet sich in Kurzimpulsen der Frage, wie man **von einer unstrukturierten Dokumentation konservierungs- und restaurierungsbezogener Daten zu strukturierten Daten** gelangt. Der Herausforderung nähert man sich dabei anhand **medienarchäologischer Beispiele**. **Einheit 3** zeigt exemplarisch die **ereignisorientierte Erfassung von Konservierungs- und Restaurierungsmaßnahmen im WissKI des SODa Semantic Coworking-Space (SCS)**.
 

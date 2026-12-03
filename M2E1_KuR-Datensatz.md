@@ -117,6 +117,8 @@ Objekte werden häufig nur partiell und im Rahmen konkreter Ausstellungs-, Forsc
 
 Die KuR-Prozesse und ihre Dokumentationen sind daher sehr unterschiedlich und umfassen nicht immer alle Aspekte des Restaurierungsprozesses.
 
+---
+
 ## 1.5 Die Sektionen
 
 Der KuR-MDS strukturiert die grundlegenden "Prozesse im Umgang mit Kunst- und Kulturgut im Kontext konservatorisch-restauratorischer Arbeiten" in **zehn übergeordnete Kategorien**, die als **Sektionen** bezeichnet werden. [9] 
@@ -172,6 +174,8 @@ Sowohl die Sektionen als auch die KuR-Metadatenelemente sind in der [**Conservat
 - Zweck und Funktion der Sektion Erhaltungskonzept (KuR-MDS Beschreibungstext)
 - Metadaten der Sektion Erhaltungskonzept (KuR-MDS Beschreibungstext)
 - Definition des Metadatums "Zuständige Person" in der Conservation Metadata Terminology
+
+---
 
 ### Zweck und Funktion der Sektion Erhaltungskonzept (KuR-MDS Beschreibungstext)
 
@@ -270,6 +274,7 @@ C. (2023). Train-the-Trainer-Konzept zum Thema Forschungsdatenmanagement (Versio
 
 [15] Mempel-Länger, L., Fischer, K., & Witt, N. (2025). Conservation Documentation Data [Webanwendung]. https://conservationdata.github.io/docu/#/ (Stand: 26.11.2026)
 
+---
 
 ### Metadaten
 

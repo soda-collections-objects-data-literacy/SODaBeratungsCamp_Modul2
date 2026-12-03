@@ -32,6 +32,8 @@ Das Modul ist als OER konzipiert. Veröffentlicht werden die Workshopmaterialien
 
 Für die Übung in Einheit 3 können Sie im [SODa Semantic Coworking-Space](https://manager.scs.sammlungen.io/) eine WissKI-Instanz anlegen. [6]
 
+Für die Nachnutzung der Begleitmaterialien beachten Sie bitte die Lizenzhinweise im technischen Konzept | [README.md](https://github.com/soda-collections-objects-data-literacy/SODaBeratungsCamp_Modul2/blob/main/README.md).
+
 Die Zielgruppen orientieren sich an den SODa Personas (z. B. Sammlungsleitende, Forschende, Restaurator*innen, technisches Personal). [3] Das Modul wurde als Präsenz-Workshop pilotiert und unter einer CC-BY-4.0-Lizenz veröffentlicht.
 
 ---

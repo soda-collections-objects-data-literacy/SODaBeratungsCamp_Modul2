@@ -243,7 +243,7 @@ duration unit: 40 Minuten (PT40M)
 
 rights: CC-BY 4.0
 
-rights description: Dieses Material steht unter der Lizenz Creative Commons Attribution 4.0 International.
+rights description: Dieses Material steht, sofern nicht anders angegeben, unter der Lizenz Creative Commons Attribution 4.0 International. Gesondert gekennzeichnete Inhalte Dritter unterliegen den jeweils ausgewiesenen Rechte- und Lizenzbestimmungen.
 
 rights link: https://creativecommons.org/licenses/by/4.0/
 

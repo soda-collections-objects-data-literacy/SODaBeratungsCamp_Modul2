@@ -65,7 +65,7 @@ Die in diesem Ordner enthaltenen Daten stehen unter der Lizenz **CC BY 4.0**
 
 Das bedeutet: Sie dürfen die Daten frei nutzen, teilen und weiterverarbeiten, solange die Quelle genannt wird.
 
-**Ausnahme:** Das Begleitmaterial zum SODa BeratungsCamp - Modul 2 enthält Fremdinhalte (Texte, Bilder, Dokumentation), die von dieser Lizenz ausgenommen sind. Dafür gelten die Lizenzen und Rechte der jeweiligen Urheber\*innen, siehe Lizenzhinweis im Abschnitt "Lizenz".
+**Ausnahme:** Das Begleitmaterial zum SODa BeratungsCamp - Modul 2 (Rekonstruktionsdokumentation I und II) enthält Fremdinhalte (Texte, Bilder, Dokumentation von Patrick Vonderau, Burg Arcade und MEGA e.V.), die von dieser Lizenz ausgenommen sind. Dafür gelten die Lizenzen und Rechte der jeweiligen Urheber\*innen, siehe Lizenzhinweis im Abschnitt "Lizenz".
 
 ---
 
@@ -96,9 +96,11 @@ Bitte nenne bei Verwendung die Quelle wie folgt:
 
 > SODa-Initiative. *SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices*. https://github.com/[user]/[repo], CC BY 4.0
 
-### Ausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2
+### Ausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2**
 
 Das Begleitmaterial (Pfad) enthält Screenshots und Ausschnitte fremder Websites. Diese Inhalte sind **nicht** von der CC-BY-Lizenz dieses Repositories erfasst, sondern unterliegen den Rechten und Lizenzen der jeweiligen Urheber\*innen:
+
+**Rekonstruktionsdokumentation I (Rave Racer)**
 
 | Inhalt | Urheber\*innen / Quelle | Lizenz |
 |--------|---------------------|--------|
@@ -106,7 +108,14 @@ Das Begleitmaterial (Pfad) enthält Screenshots und Ausschnitte fremder Websites
 | Technische Restaurierungsdokumentation | Burg Arcade, Burg Giebichenstein Kunsthochschule Halle, [Dokumentation](https://burg-halle.de/burg-arcade/doku.php?id=rave_racer) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders gekennzeichnet |
 | Bildmaterial | Jonas Hansen, Wiebke Krause sowie weitere gemäß Originalwebsite | keine offene Lizenz erteilt, alle Rechte bei den Urheber\*innen (individuelle Nachweise siehe Originalwebsite) |
 
-Die Inhalte wurden am 30.11.2026 zuletzt abgerufen. Die Weiterverwendung richtet sich ausschließlich nach den oben genannten Bedingungen buw. nach den Vorgaben der Originalquellen.
+**Rekonstruktionsdokumentation II (T42 - Tennis for Two)**
+
+| Inhalt | Urheber\*in / Quelle | Lizenz |
+|--------|---------------------|--------|
+| Texte und Bildmaterial | Museum of Electronic Games & Art (MEGA e.V.), 2026, [m-e-g-a.org](https://m-e-g-a.org) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de) |
+
+
+Alle Quellen wurden zuletzt am 30.11.2026 zuletzt abgerufen. Die Weiterverwendung richtet sich ausschließlich nach den oben genannten Bedingungen bzw. nach den Vorgaben der Originalquellen. Die Lizenzen der einzelnen Quellen dürfen nicht miteinander vermischt werden: Wer Inhalte aus verschiedenen Quellen in einem neuen Werk kombiniert, muss prüfen, ob sich Lizenzbedingungen (z.B. BY-NC und BY-SA) vereinbaren lassen.
 
 ---
 

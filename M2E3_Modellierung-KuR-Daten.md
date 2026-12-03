@@ -159,7 +159,7 @@ Im dargestellten Beispiel wird (rechts) die **Erhaltungsmaßnahme vom Typ Rekons
 
 **Hinweis:**
 
-> Für die Durchführung dieser Übung und die anschließende Diskussion in 3.4 wurde eine SCS-WissKI-Instanz vorbereitet und Daten aus der Dokumentation zu den Projekten Rave Racer [10] und T42 / Tennis for Two [11] vorerfasst, die von den Workshopteilnehmenden zu ergänzen waren. Sie können sich zu diesem Zweck und zur Vorbereitung einer eigenen SCS-WissKI-Instanz auf dem SODa Semantic Co-Working Space anmelden: https://manager.scs.sammlungen.io/
+> Für die Durchführung dieser Übung und die anschließende Diskussion in 3.4 wurde eine SCS-WissKI-Instanz vorbereitet und Daten aus der Dokumentation zu den Projekten Rave Racer [10] [12] und T42 / Tennis for Two [11] [13] vorerfasst, die von den Workshopteilnehmenden zu ergänzen waren. Sie können sich zu diesem Zweck und zur Vorbereitung einer eigenen SCS-WissKI-Instanz auf dem SODa Semantic Co-Working Space anmelden: https://manager.scs.sammlungen.io/
 
 [SCS-WissKI Medienarchäologie](https://wisski-medienarchaeologie.wisski.scs.sammlungen.io)
 
@@ -223,6 +223,10 @@ Die **Qualität strukturierter Forschungsdaten** hängt somit nicht allein von d
 [10] Vonderau, P. (2026). Das Rave Racer Projekt (Version 1) [Projektseite]. Circuit Lab, Martin-Luther-Universität Halle-Wittenberg. https://racerprojekt.de/ (Stand: 26.11.2026)
 
 [11] MEGA Museum of Electronic Games & Art e. V. (o. D.). T42: Tennis For Two with New Media @ gamescom 2012 [Ausstellungsseite]. https://www.m-e-g-a.org/exhibition/t42-tennis-for-two-with-new-media-gamescom-2012/ (Stand: 26.11.2026)
+
+[12] Burg Giebichenstein Kunsthochschule Halle. (2026). Rave Racer (Namco, 1995) [Technische Restaurierungsdokumentation]. BURG ARCADE. https://burg-halle.de/burg-arcade/doku.php?id=rave_racer (Stand: 30.11.2026)
+
+[13] MEGA Museum of Electronic Games & Art e. V. (o. D.). T42 – Tennis for Two [Projektdokumentation]. https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two (Stand: 30.11.2026)
 
 ---
 

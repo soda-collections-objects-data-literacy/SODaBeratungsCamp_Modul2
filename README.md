@@ -92,7 +92,9 @@ runtime environment: https://liascript.github.io
 
 Die im Rahmen des SODa BeratungsCamps erstellten Lehr- und Lernmaterialien stehen, sofern nicht anders angegeben, unter der [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)-Lizenz.
 
-Der vollständige Lizenztext befindet sich in der Datei [LICENSE](LICENSE). Ergänzende Rechte- und Lizenzhinweise sind der Datei [LICENSE-NOTICE.md](LICENSE-NOTICE.md) zu entnehmen.
+Der vollständige Lizenztext befindet sich in der Datei [LICENSE](LICENSE).
+
+Für Inhalte Dritter gelten die nachfolgend aufgeführten Rechte- und Lizenzbestimmungen.
 
 Bitte beachte bei der Nachnutzung die [Zitationsempfehlung](#zitationsempfehlung).
 

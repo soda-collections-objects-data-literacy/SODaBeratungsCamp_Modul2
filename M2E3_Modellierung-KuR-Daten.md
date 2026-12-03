@@ -91,6 +91,8 @@ Diese ereignisorientierte Perspektive ist für die Datenerfassung zunächst unge
 - Von der Eingabemaske zum Ereignismodell
 - Die "Zuständige Person" als Teil einer Ereignisstruktur
 
+---
+
 ### Vom KuR-MDS zur hierarchisch strukturierten Eingabemaske
 
 Die folgende **Abbildung 1** zeigt **links** einen Ausschnitt aus der [Mockup-App für Konservierungsdaten](https://conservationdata.github.io/docu/#/) (beispielhafte Eingabemaske zur Erfassung von Konservierungs- und Restaurierungsdaten auf Basis des KuR-MDS). [8] Die hierarchische Erfassungslogik entspricht der einer klassischen Eingabemaske.  

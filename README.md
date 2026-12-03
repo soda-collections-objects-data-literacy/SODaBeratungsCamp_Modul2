@@ -106,7 +106,7 @@ Die darin wiedergegebenen Originalinhalte sind von der CC BY 4.0-Lizenz der SODa
 
 **Rave Racer – Historische und technische Projektdokumentation**
 
-| Inhalt | Urheber:innen / Quelle | Rechte und Lizenz |
+| Inhalt | Urheber\*innen / Quelle | Rechte und Lizenz |
 |---|---|---|
 | Historische Dokumentation: Texte | Patrick Vonderau, 2026, [racerprojekt.de](https://racerprojekt.de) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de) |
 | Technische Restaurierungsdokumentation | BURG ARCADE, Burg Giebichenstein Kunsthochschule Halle, [Projektdokumentation](https://burg-halle.de/burg-arcade/doku.php?id=rave_racer) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders angegeben |
@@ -114,7 +114,7 @@ Die darin wiedergegebenen Originalinhalte sind von der CC BY 4.0-Lizenz der SODa
 
 **T42 – Tennis for Two – Historische und technische Projektdokumentation**
 
-| Inhalt | Urheber:innen / Quelle | Rechte und Lizenz |
+| Inhalt | Urheber\*innen / Quelle | Rechte und Lizenz |
 |---|---|---|
 | Texte und Bildmaterial | MEGA – Museum of Electronic Games & Art e. V., [Projektdokumentation](https://www.m-e-g-a.org/research-education/research/t42-tennis-for-two) | Bereitstellung als Begleitmaterial mit freundlicher Genehmigung von MEGA e. V.; weitergehende Nachnutzung gemäß den jeweiligen Rechte- und Lizenzbestimmungen |
 

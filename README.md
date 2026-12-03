@@ -96,7 +96,7 @@ Bitte nenne bei Verwendung die Quelle wie folgt:
 
 > SODa-Initiative. *SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices*. https://github.com/[user]/[repo], CC BY 4.0
 
-### Ausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2**
+### Ausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2
 
 Das Begleitmaterial (Pfad) enthält Screenshots und Ausschnitte fremder Websites. Diese Inhalte sind **nicht** von der CC-BY-Lizenz dieses Repositories erfasst, sondern unterliegen den Rechten und Lizenzen der jeweiligen Urheber\*innen:
 

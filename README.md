@@ -65,6 +65,8 @@ Die in diesem Ordner enthaltenen Daten stehen unter der Lizenz **CC BY 4.0**
 
 Das bedeutet: Sie dürfen die Daten frei nutzen, teilen und weiterverarbeiten, solange die Quelle genannt wird.
 
+**Ausnahme:** Das Begleitmaterial zum SODa BeratungsCamp - Modul 2 enthält Fremdinhalte (Texte, Bilder, Dokumentation), die von dieser Lizenz ausgenommen sind. Dafür gelten die Lizenzen und Rechte der jeweiligen Urheber\*innen, siehe Lizenzhinweis im Abschnitt "Lizenz".
+
 ---
 
 ## Technische Hinweise

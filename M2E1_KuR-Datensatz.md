@@ -129,7 +129,7 @@ Für die einzelnen **Sektionen** und den zugehörigen spezifischen **KuR-Metadat
 
   - **Pflicht:** "Umfasst jene Informationen, ohne die eine vollständige und für Dritte nachvollziehbare Dokumentation nicht möglich ist." [9]
     
-  - **Bedingte Pflicht:** "Bezeichnet Elemente, die nur unter bestimmten Umständen verpflichtend auszufüllen sind, z.b. nur wenn eine bestimmte Tätigkeit durchgeführt wurde." Der Verpflichtungsgrad adressiert Informationen, "die grundsätzlich für eine qualitätvolle Dokumentation erwartet werden (die also über eine bloße Empfehlung hinausgehen), in der realen Praxis jedoch zum Zeitpunkt der Erfassung häufig nicht (mehr) verfügbar sind. (z.B. bei der Retrodigitalisierung analoger Berichte)." [9]
+  - **Bedingte Pflicht:** "Bezeichnet Elemente, die nur unter bestimmten Umständen verpflichtend auszufüllen sind, z.b. nur wenn eine bestimmte Tätigkeit durchgeführt wurde." Der Verpflichtungsgrad adressiert Informationen, "die grundsätzlich für eine qualitätvolle Dokumentation erwartet werden (die also über eine bloße Empfehlung hinausgehen), in der realen Praxis jedoch zum Zeitpunkt der Erfassung häufig nicht (mehr) verfügbar sind. (z.B. bei der Retrodigitalisierung analoger Berichte)."[9]
     
   - **Empfohlen:** "Bezieht sich auf Informationen, die aus fachlicher Sicht als wünschenswert deklariert werden. Ihre Erfassung verbessert die Qualität und Nachnutzbarkeit der Dokumentation erheblich, ohne dass ihr Fehlen das grundlegende Verständnis der konservatorisch-restauratorischen Dokumentation beeinträchtigt." [9]
     

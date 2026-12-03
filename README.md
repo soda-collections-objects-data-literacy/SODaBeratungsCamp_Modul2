@@ -94,9 +94,17 @@ Bitte nenne bei Verwendung die Quelle wie folgt:
 
 > SODa-Initiative. *SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices*. https://github.com/[user]/[repo], CC BY 4.0
 
-### Ausnahmen
+### Ausnahme: Begleitmaterialien zum SODa BeratungsCamp - Modul 2
 
-Für folgende Übungsmaterialien gelten abweichende Lizenzen. 
+Das Begleitmaterial (Pfad) enthält Screenshots und Ausschnitte fremder Websites. Diese Inhalte sind **nicht** von der CC-BY-Lizenz dieses Repositories erfasst, sondern unterliegen den Rechten und Lizenzen der jeweiligen Urheber\*innen:
+
+| Inhalt | Urheber / Quelle | Lizenz |
+|--------|---------------------|--------|
+| Historische Dokumentation: Texte | Patrick Vonderau, 2026, [racerprojekt.de](https://racerprojekt.de) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.de) |
+| Technische Restaurierungsdokumentation | Burg Arcade, Burg Giebichenstein Kunsthochschule Halle, [Dokumentation](https://burg-halle.de/burg-arcade/doku.php?id=rave_racer) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), sofern nicht anders gekennzeichnet |
+| Bildmaterial | Jonas Hansen, Wiebke Krause sowie weitere gemäß Originalwebsite | keine offene Lizenz erteilt, alle Rechte bei den Urheber:innen (individuelle Nachweise siehe Originalwebsite) |
+
+Die Inhalte wurden am 30.11.2026 zuletzt abgerufen. Die Weiterverwendung richtet sich ausschließlich nach den oben genannten Bedingungen buw. nach den Vorgaben der Originalquellen.
 
 ---
 

@@ -271,7 +271,7 @@ Zunächst vergleichen jeweils die beiden Gruppen, die dasselbe Beispiel bearbeit
 > - Wo unterscheiden sich die Annotationen der beiden Gruppen?
 > 
 > Dauer: ca. 5 Min.
-> 
+
 
 ---
 
